@@ -1,0 +1,1 @@
+('D', 'DOWN', 'E', 'LEFT', 'E', 'LEFT', 'E', 'LEFT', 'B', 'DOWN', 'B', 'DOWN', 'F', 'UP', 'F', 'UP', 'G', 'UP', 'G', 'UP', 'G', 'UP', 'C', 'LEFT', 'C', 'LEFT', 'G', 'UP', 'H', 'RIGHT', 'H', 'RIGHT', 'B', 'DOWN', 'A', 'RIGHT', 'A', 'RIGHT', 'A', 'RIGHT', 'B', 'UP', 'H', 'LEFT', 'F', 'DOWN', 'F', 'DOWN', 'A', 'RIGHT')
